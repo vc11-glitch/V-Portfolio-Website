@@ -18,6 +18,11 @@ includes its original MIT `LICENSE`.
 | `explainer-default`, `explainer-engaging`, `explainer-high-energy`, `motion-broll`, `sound-effects`, `object-separation` | Motion-graphics explainers, B-roll, a sound-effects pass, and subject cut-out with SAM 2 running locally | [Barty-Bart/motion-graphics](https://github.com/Barty-Bart/motion-graphics) |
 | `video-typography` | Rules for text overlays on vertical video: safe zones, size hierarchy, font pairing, scrims instead of shadows, and rendering from an HTML/CSS template | Added from a user-supplied guide |
 | `reel-text-animation` | Timing, easing and presets for animating text in Reels/TikTok/Shorts: mask reveal, pop-in, karaoke, word stagger, typewriter, blur resolve, chosen by content type | Added from a user-supplied guide |
+| `hook-direction` | First 1.5 s three-layer hook (visual, text, audio), the 15-45 s retention arc, and one-subject/one-text-block restraint | Added from a user-supplied guide |
+| `motion-framing` | Slow drift on every shot, punch-in zooms, eye-line reframing, and hard cuts over stylised transitions | Added from a user-supplied guide |
+| `colour-grading` | Shot-to-shot exposure and white-balance matching, one look at 30-60%, skin-tone protection, scrims under text | Added from a user-supplied guide |
+| `video-pacing` | Dead-air trimming, a visual change every 1.5-3 s, beat-synced cuts, J/L-cuts and speed ramps | Added from a user-supplied guide |
+| `audio-mastering` | -14 LUFS / -1 dBTP master, voiceover chain, side-chain ducking, EQ carving and restrained SFX | Added from a user-supplied guide |
 
 Optional paid add-ons, which you never need:
 - `motion-design` can fetch components from 21st.dev (needs an `API_KEY_21ST`)
