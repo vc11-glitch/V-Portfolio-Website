@@ -17,6 +17,7 @@ includes its original MIT `LICENSE`.
 | `text-to-lottie` | Turns a text prompt into a Lottie animation | [diffusionstudio/lottie](https://github.com/diffusionstudio/lottie) |
 | `explainer-default`, `explainer-engaging`, `explainer-high-energy`, `motion-broll`, `sound-effects`, `object-separation` | Motion-graphics explainers, B-roll, a sound-effects pass, and subject cut-out with SAM 2 running locally | [Barty-Bart/motion-graphics](https://github.com/Barty-Bart/motion-graphics) |
 | `video-typography` | Rules for text overlays on vertical video: safe zones, size hierarchy, font pairing, scrims instead of shadows, and rendering from an HTML/CSS template | Added from a user-supplied guide |
+| `reel-text-animation` | Timing, easing and presets for animating text in Reels/TikTok/Shorts: mask reveal, pop-in, karaoke, word stagger, typewriter, blur resolve, chosen by content type | Added from a user-supplied guide |
 
 Optional paid add-ons, which you never need:
 - `motion-design` can fetch components from 21st.dev (needs an `API_KEY_21ST`)
