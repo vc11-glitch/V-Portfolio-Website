@@ -46,3 +46,16 @@ Never open with a fade from black, a logo card, or silence. At **`0.0s`**, trigg
 - [ ] Each section of the arc has its own visual, with cuts every 1.5–2.5 s in the context section.
 - [ ] Never more than one subject and one text block on screen.
 - [ ] The ending resolves cleanly or loops back to 0.0 s.
+
+## Appendix — Patterns from reference reels (medi-spa / clinic accounts)
+
+Observed in user-supplied reference reels. Use them as patterns, not templates, and run every borrowed idea through the brand's messaging rules.
+
+* **One text block across many cuts.** A two-beat line ("Them: … / Us: …") or a three-line product card stays fixed while the footage cuts underneath. The picture changes; the words don't. This is how these reels feel fast but stay readable.
+* **Beat-locked montage.** One 12 s reel cuts every 0.6 s exactly (a 100 BPM grid), and every shot is a different practitioner, room or client. This only works with a large footage library. With 3–4 clips, use fewer cuts plus punch-ins and flips instead.
+* **Two angles of one treatment.** A long-form educational reel alternates a wide shot (practitioner and client) with a macro of the device on skin every 2–4 s. It feels like a two-camera shoot.
+* **Series titles.** "THE NECK SERIES: PART TWO" in small tracked caps, followed by the treatment name typed on with a cursor. Numbered series build return viewing, which suits a programme or continuity message.
+* **Editorial type stack.** Small serif brand line, bold serif title, tracked uppercase sub-line ("AVAILABLE NOW IN CLINIC"), placed top-centre over a seasonal scene.
+* **Short and loopable.** 9–12 s for montage and product reels, ending without a separate end card so the loop is seamless. Long-form (60–80 s) is reserved for voiced education.
+* **Loudness.** All three reference reels measure −14 LUFS integrated, which matches audio-mastering §1.
+* **Watch-outs when borrowing:** the "Them / Us" reply is a contrast line ("No, they're already beautiful…"), so check it against any banned "It isn't X, it's Y" rule. Logo watermarks appear in these reels; drop them where a brand bans logo overlays. Text in the references is often smaller than video-typography allows for phones, so keep our sizes.
